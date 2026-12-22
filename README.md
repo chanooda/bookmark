@@ -28,4 +28,4 @@ pnpm check        # biome
 
 ## 관련
 
-다른 프로젝트와의 관계는 [obsidian vault](https://github.com/chanooda/obsidian)에서 관리합니다. 로컬에서는 이 저장소와 나란히 있는 `../obsidian`입니다.
+다른 프로젝트와의 관계는 [ontology](https://github.com/chanooda/ontology)에서 관리합니다. 로컬에서는 이 저장소와 나란히 있는 `../ontology`입니다.
