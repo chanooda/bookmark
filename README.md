@@ -7,12 +7,12 @@ Chrome 새 탭을 북마크 관리 화면으로 바꾸는 확장 프로그램입
 - React + Vite, TanStack Query, dnd-kit(드래그 정렬), shadcn/ui
 - `@chanooda/libs`, `@chanooda/libs-react`를 씁니다
 - chrome API가 없는 개발 환경에서는 mock 북마크 트리로 대체합니다
-- 화면 설정(보기 방식, 언어, 테마)은 브라우저 local storage에 둡니다
+- 화면 설정(언어, 테마)은 브라우저 local storage에 둡니다
 
 ## 실행
 
 ```sh
-pnpm install
+pnpm install      # @chanooda 패키지를 받으려면 GITHUB_AUTH_TOKEN(read:packages)이 필요합니다
 pnpm dev          # 개발 서버
 pnpm build:ext    # 확장 프로그램 빌드, mark-extension.zip 생성
 pnpm check        # biome
